@@ -1,0 +1,8 @@
+name: kimi_code
+title: Kimi Code
+description: Adds Kimi Code as an OpenAI-compatible coding LLM provider for Agent
+  Zero.
+version: 1.0.0
+settings_sections: []
+per_project_config: false
+per_agent_config: false
